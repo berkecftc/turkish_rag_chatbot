@@ -23,7 +23,7 @@ jobs:
     defaults: { run: { working-directory: backend } }
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           version: "0.12.17"
           # Pinned so CI resolves against the same interpreter the image uses;
@@ -99,7 +99,7 @@ jobs:
       HF_HOME: /home/runner/.cache/huggingface
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           version: "0.12.17"
           # Pinned so CI resolves against the same interpreter the image uses;
@@ -169,7 +169,7 @@ jobs:
       STORAGE_SECRET_KEY: minio123
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           version: "0.12.17"
           # Pinned so CI resolves against the same interpreter the image uses;
