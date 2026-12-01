@@ -110,7 +110,7 @@ jobs:
       - name: System deps (OCR/PDF)
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-tur poppler-utils
       - name: Cache HF embedding models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: /home/runner/.cache/huggingface
           key: hf-models-${{ runner.os }}-bge-m3
