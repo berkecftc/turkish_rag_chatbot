@@ -31,7 +31,7 @@
     "rehype-highlight": "^7.0.2",
     "remark-gfm": "^4.0.1",
     "sonner": "^2.0.7",
-    "tailwind-merge": "^2.5.5",
+    "tailwind-merge": "^3.7.1",
     "zod": "^4.4.3",
     "zustand": "^5.0.2"
   },
