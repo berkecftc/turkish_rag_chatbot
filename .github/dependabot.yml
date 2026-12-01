@@ -1,0 +1,26 @@
+# Keeps lockfiles ahead of the weekly Trivy scan in ci.yml: security fixes
+# arrive as PRs instead of as a red scheduled run.
+version: 2
+updates:
+  - package-ecosystem: uv
+    directory: /backend
+    target-branch: feat/frontend-experience
+    schedule: { interval: weekly, day: sunday }
+    open-pull-requests-limit: 5
+    groups:
+      python-minor-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: npm
+    directory: /frontend
+    target-branch: feat/frontend-experience
+    schedule: { interval: weekly, day: sunday }
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: feat/frontend-experience
+    schedule: { interval: monthly }
