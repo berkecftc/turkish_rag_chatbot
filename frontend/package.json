@@ -13,7 +13,7 @@
   "dependencies": {
     "@hookform/resolvers": "^5.9.2",
     "@tanstack/react-query": "^5.108.4",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
@@ -27,7 +27,7 @@
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.7",
     "react-window": "^2.5.4",
-    "recharts": "^3.11.2",
+    "recharts": "^3.11.3",
     "rehype-highlight": "^7.0.2",
     "remark-gfm": "^4.0.1",
     "sonner": "^2.0.8",
