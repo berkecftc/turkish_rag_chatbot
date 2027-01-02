@@ -46,7 +46,7 @@ jobs:
     defaults: { run: { working-directory: frontend } }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -201,7 +201,7 @@ jobs:
         run: |
           pip install pip-audit
           pip-audit --strict --skip-editable . || true   # advisory
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: "20" }
       - name: npm audit (frontend deps, advisory)
         working-directory: frontend
